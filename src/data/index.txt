@@ -1315,7 +1315,7 @@ alaqedarkirî	rd
 alaqedar kirin	lk	t
 alarm	nd
 Alaska	sn	i
-alastin	lk		alîstin
+alastin	lk,nd		alîstin
 alaş	nd
 alaşî	nd
 alaşkirî	rd		alaş
@@ -1408,7 +1408,7 @@ aletrîk	nd	i
 alet bûn	bw
 alevêre dalevêre kirin	bw
 alevizk	nd
-alewî	nd		elewî
+alewî	nd,rd		elewî
 alewtî	nd
 aleyh	hk
 aleyhdar	rd
@@ -4419,7 +4419,7 @@ Awusturalya	sn		Awistralya
 Awusturya	sn		Awistirya
 awûş	nd
 awzengî	nd		zengû
-aw dan	lk
+aw dan	lk		av dan
 ax	nd,bn	i
 Axa	sn
 axa	nd
@@ -6500,6 +6500,7 @@ baxlame	nd		baxleme
 baxlema	nd
 baxlemayî	nd
 baxleme	nd
+Baxo	nd
 baxox	nd	i
 baxoxî	nd
 Baxoz	sn
@@ -7433,7 +7434,7 @@ beleşî	nd		belaşî
 belewela	rd
 belewelakirî	rd
 belezûrî bûn	lk
-belê	hk
+belê	hk,gd
 belêm	nd		lê
 Belên	sn
 belênî	rd
@@ -23394,6 +23395,7 @@ bipere	rd
 biperebûn	nd
 biperetî	nd
 biperg	rd
+bipergal	rd
 bipergalî	rd
 biperistin	rd
 biperistinî	nd
@@ -28800,7 +28802,6 @@ bi per	hk		biperr
 bi perawêzî	hk		biperawêzî
 bi peretî	nd		biperetî
 bi pere nîne	bw
-bi pergal	hk
 bi perîşanî	hk
 bi peroş	hk		biperoş
 bi perr	hk
@@ -33192,7 +33193,7 @@ cîhnavk	nd		cînav
 cîh girtin	lk		cih girtin
 cîk	nd
 cîkî	nd		jîrkî
-cîl	nd		cêl
+cîl	nd
 cîla	nd
 cîlaker	nd
 cîlakerî	nd
@@ -36746,7 +36747,7 @@ cwîyîn	lk		cûn
 çûçelkî	nd
 çûçelkîtî	nd		çûçelkî
 çûçelktî	nd		çûçelkî
-çûçik	nd,rd	e
+çûçik	nd,rd
 çûçik çiqasî bifire, gava avê vedixwe li xwedê dinêre	gp
 çûçik li ser garisên feqîran datînin	gp
 çûçik wê li çolê bi hevgirin, û di nav garisê me de wê li hev werin	gp
@@ -38587,6 +38588,7 @@ daspartinî	nd
 dastan	nd
 dastanî	nd
 dastanvan	nd
+dastîn	lk
 dasûk	nd
 dasvanî	nd
 das lê neketin	bw
@@ -39577,7 +39579,6 @@ deng	nd,rd
 dengandin	lk	t
 denganî	nd
 dengayî	nd
-dengaz	rd
 dengber	nd
 dengbêj	nd	i
 dengbêjî	nd
@@ -39752,6 +39753,7 @@ depreş	nd
 deq	nd	i
 deqandin	lk	t
 deqandî	rd
+deqbend	nd
 deqdayî	nd		deq
 deqdeqîbûn	nd
 deqdeqî bûn	lk
@@ -46887,7 +46889,7 @@ eletrîg	nd		aletrîk
 eletrîk	nd		aletrîk
 elewat	rd
 elewat kirin	bw		yek rêx kirin
-elewî	nd
+elewî	nd,rd
 elewîtî	nd
 eleyhî	dç
 eleyhîselam	bw
@@ -48972,7 +48974,7 @@ ezber kirin	lk	t
 ezbet	nd		azbat
 ezbol	nd
 Ezcan	sn
-ezdayî	rd
+ezdayî	nd		êzidî
 ezdewac	nd		zewac
 ezdiwac	nd		zewac
 Ezdulezîz	sn		Ebdilezîz
@@ -49758,10 +49760,8 @@ e-poste	nd	e
 êzing hilgirtin	lk		êzing
 êzing rahiştin	bw
 êzî	nd
-Êzîdî	nd		êzidî
 êzîdî	nd		êzidî
-Êzîdîtî	nd		êzidî
-êzîdîtî	rd
+êzîdîtî	nd		êzidîtî
 êzîdî bê simêl nabe	gp		êzdî bê simbêl nabe
 êzîdî kirasê sipîy e, gerek deq lê nekeve	gp		êzdî kirasê sipî ye gereke deq lê nekevin
 êzîng	nd		êzing
@@ -50921,7 +50921,7 @@ feylesofî	nd		fîlozofî
 feylesofkî	nd		fîlozofkî
 feylesûf	nd
 feylezof	nd		fîlozof
-feylî	nd
+feylî	nd	i
 feylîtî	nd
 Feyro	sn
 feyroz	nd		fîroz
@@ -52135,7 +52135,7 @@ fîrik	nd
 fîriyan	lk		fûrîn
 fîrîg	nd
 fîrîgî	nd		varik
-fîrîn	lk		fûrîn
+fîrîn	lk,nd		fûrîn
 fîrketan	nd
 fîrma	nd
 Fîroz	sn
@@ -64841,7 +64841,7 @@ hîbeker	nd
 hîbekirî	rd
 hîbename	nd
 hîber	nd		hînber
-hîbûyî	rd		hînbûyî
+hîbûyî	rd
 hîcab	nd
 Hîcaz	sn
 hîciv	nd		hîcîw
@@ -64977,7 +64977,6 @@ hînbertî	nd		hînberî
 hînbûna dêv	bw
 hînbûnî	nd
 hînbûya hîn neke hînkira bîr neke	gp		hînkar hîn meke, te hîn kir ji bîr neke
-hînbûyî	rd		hîn
 hînbûyîn	nd
 hînbûyî bûn	lk
 hînbûyî ji harbûyî xerabtir e	gp		hîn bûyî ji harbûyan xirabtir e
@@ -74712,7 +74711,7 @@ kirin nava	lk
 kirin nava kêşekî gû û agir berdanê	bw
 kirin navê	lk
 kirin nav kêşekî gû û agir berdanê	bw		kirin nava kêşekî gû û agir berdanê
-kirin nimûne	lk
+kirin nimûne	lk		nimûne
 kirin nîvî	lk
 kirin nûzînî	lk
 kirin ofînî	lk
@@ -78039,6 +78038,7 @@ laboratoryûm	nd		laboratiwar
 laboratuar	nd		laboratiwar
 labûn	nd
 lac	nd
+lacik	nd
 laciwerd	nd	i
 laciwerdî	nd
 laciwerdîtî	nd		laciwerdî
@@ -80460,6 +80460,7 @@ li nav xistin	lk		li nav
 li netûyê çûn	lk
 li nigê kesekî çûn	bw
 li nik	nd
+li nîvê dan	lk
 li paş	dç
 li paşiyê tim başî hebû ya,wê li paşiya pêz ker tinebûya	gp
 li paş man	lk		li paş
@@ -82604,6 +82605,7 @@ mecnûntî	nd		mecnûnî
 Meco	sn
 mecra	nd
 mecrefe	nd	i
+mecusîtî	nd
 mecûn	nd		macûn
 mecûsiyane	rd
 mecûsî	nd
@@ -85005,8 +85007,6 @@ mêvankar	nd
 mêvanname	nd
 mêvanperwer	rd
 mêvanperwerî	rd
-mêvanperwerîtî	rd		mêvanperwerî
-mêvanperwertî	rd		mêvanperwerî
 mêvantî	nd		mêvanî
 mêvanxane	rd
 mêvanxoş	rd		mêvanxweş
@@ -92686,7 +92686,8 @@ nimrokirin	nd
 nimrokirî	rd		nimrekirî
 nimro kirin	lk
 Nimrûd	sn		Nemrûd
-nimûnebûyî	rd
+nimûne	nd
+nimûnebûyî	rd		nimûne
 nimûnekirî	rd
 nimûner	nd		nimîner
 nimûnerî	nd		nimînerî
@@ -93916,7 +93917,7 @@ nume-num	nd		nim
 numîner	nd		nimîner
 numnum	nd		nim
 numre	nd
-numûne	nd
+numûne	nd		nimûne
 num-num	nd		nim
 nuqav	nd
 nuqaw	nd
@@ -98555,7 +98556,6 @@ pêşêlbûn	nd
 pêşêl kirin	lk
 pêşêwr	nd
 pêşêxistin	nd
-pêşfêrgeh	nd		pêşdibistan
 pêşgarî	nd
 pêşgavavêj	nd
 pêşgavî	nd
@@ -98574,7 +98574,6 @@ pêşgotinî	nd
 pêşgotî	rd
 pêşhatin	nd
 pêşhingavavêj	nd
-pêşhîngeh	nd		pêşdibistan
 pêşhukmî	nd
 pêşik	nd
 pêşikî	nd
@@ -100319,7 +100318,7 @@ piş ra	hk		piştre
 piş re	hk		piştre
 piş ve	hk		paş ve
 piş-	pg		pişt-
-pit	rd
+pit	nd,rd
 pitandin	lk	t
 pitane	rd
 pitat	nd		petat
@@ -112893,14 +112892,15 @@ serkîbûn	nd
 serkîkirin	nd
 serkî bûn	lk
 serkî kirin	lk
-serkolbûyî	rd
+serkol	rd
+serkolbûyî	rd		serkol
 serkolî	nd
 serkolkirî	rd
 serkomandanane	rd
 serkomandarane	rd
 serkomtanane	rd
 serkop	nd
-serkot	rd
+serkot	rd		serkol
 serkul	rd
 serkundir	rd
 serkupî	nd		serkûpî
@@ -114333,6 +114333,7 @@ sikon	nd		sikûn
 sikotîn	nd		skotîn
 sikr	nd		sikir
 sikrat	nd		sekerat
+siktir	bw
 siktî	nd		sikî
 sikur	nd
 sikûm	nd
@@ -115894,6 +115895,8 @@ solik	nd
 solipsîzm	nd
 solist	nd		solîst
 solix	nd
+Solîn	sn
+solîn	nd
 solîst	nd
 solîstî	nd
 solkerê xwe be, xoştiviyê xelkê be	gp		şulkerê xwe be, xoştiviyê xelkê be
@@ -121530,7 +121533,7 @@ taqsîm	nd		teqsîm
 taqwîm	nd		teqwîm
 tar	nd
 Tara	sn
-tara	rd
+tara	rd,nd
 tarackirin	nd
 tarasî	nd
 tarayî	nd
@@ -124068,7 +124071,6 @@ tevberî kirin	lk
 tevbûyî	rd		tev
 tevçûn	nd		tev
 tevda	cn
-tevdan	lk
 tevdanî	nd
 tevdan ji helîsê re başe	gp
 tevdan ji helîsê re baş e	gp		tevdan ji helîsê re başe
@@ -124240,6 +124242,7 @@ tevzkirin	nd
 tevzkirinkî	nd
 tev bikin, tev bixwin	gp
 tev çûn	lk		tev
+tev dan	lk	i
 tev gerin	lk		tev gerîn
 tev gerîn	lk	t
 tev gerrîn	lk		tev gerîn
@@ -125019,7 +125022,7 @@ têkst	nd		tekst
 têkstîl	nd		tekstîl
 têkurkî	nd
 têkûz	rd		tekûz
-têkvedan	lk
+têkvedan	nd
 têkvedanî	rd		têkvedayî
 têkvedankar	nd
 têkvedan kirin	lk
@@ -126211,7 +126214,7 @@ tizûrk	nd		zelû
 Tizyan	nd
 tiz kirin	lk
 ti bi devê gurekî har herê	bw
-ti car	hk
+ti car	hk,nd
 ti çiya ko rê vê nekevin nînin	gp
 ti dar serî xwe gêştine ezmana tineni	gp
 ti dar tineye ko ba lê nekeve	gp
@@ -127288,7 +127291,7 @@ tu bû roviyê me ji mirîşkên xura tîmarkirî	gp		tu bû wek roviyê me ji m
 tu bû sipiya di ber pizyan de	gp
 tu bû wek kûsiyê berî kêrgiyê ( keroşk ) gihîştî cih	gp
 tu bû wek roviyê me ji mirîşkên xwe re tûmar kirî	gp
-tu car	hk
+tu car	hk,nd
 tu car rêya te rast neçe	bw
 tu car rîya te rast neçe	bw
 tu cehnemê nebînî, buhuşt bi te şêrîn nabe	gp		ta tu dujehê nebînî, buhişt bi te xweş nabî
@@ -130814,7 +130817,6 @@ wî li min daye, ew digrî	gp
 wî tûrê xweş e li serê wî kerî	gp
 wî wextî	cn
 wî zemanî	cn
-Wohnort	nd
 wolof	nd
 wolofî	nd,rd
 wolofîtî	nd		wolofî
@@ -132359,6 +132361,7 @@ xewoke	rd		xewokî
 xewokî	rd
 xewre	nd
 xewrîn	lk		xewirîn
+xewsar	nd
 xewsivik	rd
 xewtin	lk
 xewtî	rd
@@ -133248,6 +133251,7 @@ xişm	nd
 xişok	nd		xwijok
 xişokî	rd
 xişol	nd
+xişore	nd
 xişr	nd
 xişronek	nd
 xişrûk	nd	i
@@ -134002,7 +134006,7 @@ xurikxwarin	nd		xurik
 xurik xwarin	lk		xurik
 xurimîn	lk
 xurinî	nd		xurînî
-xurist	nd		xwerist
+xurist	nd
 xuristî	rd		xweristî
 xuritîk	nd
 xuriyan	lk		xurîn
@@ -136702,7 +136706,7 @@ yêxkirî	rd
 yêxsîr	nd		êsîr
 yêx kirin	lk	t
 yêzdan	nd		yezdan
-Yêzîdîtî	nd		Êzîdîtî
+yêzîdîtî	nd		êzidîtî
 yê biçîte masiya dê qûna wî ter bît	bw
 yê bilind bifire, wê nizim dayne	gp		yê bilind bifirê, wê nizim ( alçaq ) bikevê
 yê bilind bifirê, wê nizim ( alçaq ) bikevê	gp		kî bilind bifirê, wê nizim bikevê
@@ -137859,16 +137863,15 @@ zerdelo	nd
 Zerdeşt	sn	i
 Zerdeştî	sn	i
 zerdeştî	nd,rd
-Zerdeştîtî	nd
 zerdeştîtî	nd
 zerdik	nd		zerik
 zerdî	nd
 Zerdo	sn
 zerdoştî	nd		zerdeştî
 Zerdûşt	sn		Zerdeşt
-Zerdûştî	nd		zerdûştî
+Zerdûştî	nd		Zerdeştî
 zerdûştî	nd		zerdeştî
-Zerdûştîtî	nd		Zerdeştîtî
+zerdûştîtî	nd		zerdeştîtî
 zereçal	nd		zerdeçal
 zerek	nd
 zerekî	nd
